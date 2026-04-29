@@ -19,3 +19,4 @@ Campus second-hand marketplace prototype.
 
 npm install
 npm run dev
+....................
